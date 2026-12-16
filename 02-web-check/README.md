@@ -17,8 +17,7 @@
 - 關店後：一樣變成 couldn't connect，卡在第二關
 
 ## 踩到的錯
-- 會漏寫根據
-- 把 update 跟 upgrade 搞混
+- 把 update 跟 upgrade 搞混(原本以為upgrade是更新軟體清單，其實是更新軟體)
 - status判斷
 - 404是找不到這一頁
 
@@ -26,4 +25,5 @@
 先用 curl -I 看回應是什麼：
 - 如果出現resolve → 卡在第 1 關，用 ping 查
 - 如果出現 couldn't connect → 卡在第 2 或第 3 關，用 sudo ss -tulnp 和 sudo ufw status 查
-- 如果出現 HTTP 數字 → 看數字顯示甚麼 200代表成功 404代表沒有這一頁 500代表伺服器內部出錯
+- 如果出現 HTTP 數字 → 看數字顯示甚麼 200代表成功 404代表沒有這一頁 500代表伺服器內部出錯 4開頭是使用者問題 5是伺服器
+問題
